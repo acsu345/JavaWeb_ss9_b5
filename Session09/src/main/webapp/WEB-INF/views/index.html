@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>I18N Demo</title>
+</head>
+<body>
+
+<h2 th:text="#{hello}"></h2>
+
+<ul>
+  <li th:text="#{cart}"></li>
+  <li th:text="#{promo}"></li>
+</ul>
+
+<hr/>
+
+<!-- Switch language -->
+<a href="?lang=en">English</a> |
+<a href="?lang=ja">日本語</a> |
+<a href="?lang=ko">한국어</a>
+
+</body>
+</html>
